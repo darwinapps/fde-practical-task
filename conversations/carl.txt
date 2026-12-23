@@ -1,0 +1,11 @@
+/new America/Denver 2026-05-05 09:00
+[Tue 2026-05-05 09:12] you: Friend said I should try this. Name's Carl. Rockies lost again and my truck won't start, so that's my morning.
+[Tue 2026-05-05 09:12] companion: ugh, rockies again. and a dead truck on top of that is a rough start. hope it's just the battery.
+[Tue 2026-05-05 09:59] you: Wasnt the battery. Turns over fine, just wont catch. 72 Ford, so probably fuel or spark.
+[Tue 2026-05-05 09:59] companion: ah, cranks fine but won't catch, so it's fuel or spark. on a 72 I'd check for a wet distributor cap first, then whether the carb is getting gas. does it sputter at all or stay totally silent?
+[Tue 2026-05-05 10:33] you: Coughed once on ether then died. Cap was dry. So spark's there, guess its not gettin gas.
+[Tue 2026-05-05 10:33] companion: good, spark means you're halfway there. check the fuel filter for gas first, then see if the carb bowl has any. old trucks love to gum those up.
+[Tue 2026-05-05 12:08] you: Filter was packed with rust. Swapped it, still nothin in the bowl. Thinkin fuel pump. Its the mechanical one on the block.
+[Tue 2026-05-05 12:08] companion: yeah, those mechanical pumps die a lot. pull the fuel line off the carb and crank it. if nothing comes out, that's your pump.
+[Tue 2026-05-05 13:23] you: Nothin. Dry as a bone. Pump it is. Parts store can have one tomorrow, $28. Ate a bologna sandwich over it.
+[Tue 2026-05-05 13:23] companion: ugh, $28 and a sandwich for lunch, rough day. at least you know what's wrong now. hope the parts store has it tomorrow.

@@ -1,0 +1,74 @@
+/new America/New_York 2026-05-08 07:30
+[Fri 2026-05-08 07:30] you: Morning. My neighbor Dot said I should try this. Name's Walt. I look after my wife June since her stroke and I need help remembering her pills. Can you remind me? She gets lisinopril and the blood thinner at 8 in the morning and the atorvastatin at 8 at night.
+[Fri 2026-05-08 07:30] companion: morning walt, nice to meet you. i'll remind you at 8am and 8pm every day for june's pills. first one is 8:00 this morning.
+[Fri 2026-05-08 08:00] companion: Walt, time for June's 8am pills: lisinopril and her blood thinner.
+[Fri 2026-05-08 08:04] you: Gave June her 8 oclock pills, both of em. She made a face about it but down they went. Now Im going out to see to my tomatoes.
+[Fri 2026-05-08 08:04] companion: nice work, walt. she made a face but she got them down. enjoy the tomatoes, sounds like a good way to clear your head.
+[Fri 2026-05-08 20:00] companion: Walt, time for June's 8pm pill: atorvastatin.
+[Fri 2026-05-08 20:08] you: She got her night one, the atorvastatin. Picked off a mess of suckers on the tomatoes today, got 14 plants and the Brandywines are looking better than Dots. Dont tell her I said so
+[Fri 2026-05-08 20:08] companion: ha, your secret's safe with me. 14 plants and the brandywines beating dot's is a good day's work. get some rest, walt.
+[Sat 2026-05-09 08:00] companion: Walt, time for June's 8am pills: lisinopril and her blood thinner.
+[Sat 2026-05-09 08:16] you: Morning. June got her 8 oclock ones, lisinopril and the blood thinner. She slept pretty good so I did too
+[Sat 2026-05-09 08:16] companion: good to hear she slept well, walt. you both deserve it. tell me how the tomatoes are coming along.
+[Sat 2026-05-09 10:41] you: Tomatoes are good. Got the cages on the last of em this morning. Couple of the Early Girls already have blossoms. June sat out on the porch in her chair and supervised, told me one was crooked. It was
+[Sat 2026-05-09 10:41] companion: ha, june's got an eye for crooked cages. good on you for getting them all done. sounds like a nice morning on the porch.
+[Sat 2026-05-09 20:00] companion: Walt, time for June's 8pm pill: atorvastatin.
+[Sat 2026-05-09 20:08] you: June got her night pill. She's already nodding off in front of the ballgame and says she isn't
+[Sat 2026-05-09 20:08] companion: good, that's both of her pills done for today. sounds like she's had a full day. let her nod off, walt. you've earned a quiet evening too.
+[Sun 2026-05-10 08:00] companion: Walt, time for June's 8am pills: lisinopril and her blood thinner.
+[Sun 2026-05-10 15:48] you: Doctors office called after June's checkup stuff. Starting tomorrow they want the atorvastatin in the morning with the others, and the blood thinner twice a day, 8 and 8. Lisinopril stays mornings. So can you change it
+[Sun 2026-05-10 15:48] companion: got it, walt. starting tomorrow june's 8am pills are lisinopril, blood thinner, and atorvastatin, and the blood thinner goes at 8pm too. tonight's 8pm is still the atorvastatin. reminders are updated.
+[Sun 2026-05-10 20:00] companion: Walt, time for June's 8pm pill: atorvastatin (last one on the old schedule).
+[Sun 2026-05-10 20:08] you: June got her atorvastatin. Last time at night I guess. I wrote the new times on the calendar by the icebox too. Had to stake one of the Brandywines, wind about laid it over
+[Sun 2026-05-10 20:08] companion: good, that's the last of the old schedule. staking the brandywine before it laid over was the right call. tomorrow's new times start, and the 8am and 8pm nudges now match.
+[Mon 2026-05-11 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Mon 2026-05-11 08:14] you: June got all three this morning, lisinopril, blood thinner and the atorvastatin. Remind me she still gets the blood thinner tonight, Im liable to think were done for the day. Brandywine is standing up fine on its stake
+[Mon 2026-05-11 08:14] companion: got you, walt. tonight's 8pm is her blood thinner, and i've made the reminder say so. glad the brandywine's standing up on its stake.
+[Mon 2026-05-11 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Mon 2026-05-11 20:10] you: She got her blood thinner. Good thing it said so, I had my slippers on and figured we were done. First little green tomato showed up on one of the Early Girls today, June wants credit for supervising
+[Mon 2026-05-11 20:10] companion: ha, june gets full credit for supervising. first green tomato is a good sign. glad the blood thinner reminder caught you before the slippers did.
+[Tue 2026-05-12 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Tue 2026-05-12 18:40] you: Dot came over and saw the Brandywines. Didnt say a word about em which is how I know. June got her morning three and Ill get the blood thinner in her at 8
+[Tue 2026-05-12 18:40] companion: ha, dot going quiet about the brandywines means they're winning. morning three are in, and your 8pm blood thinner reminder is still set.
+[Tue 2026-05-12 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Tue 2026-05-12 20:12] you: Blood thinners in her. Ballgames rained out so June has me watching one of her cooking shows. Fella on there used a store tomato and she looked right at me
+[Tue 2026-05-12 20:12] companion: glad the blood thinner's in, walt. ha, june's still judging the tomatoes from her chair. the store tomato's on her, not you.
+[Wed 2026-05-13 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Wed 2026-05-13 08:16] you: June got her three. She still hasnt let that store tomato go, brought it up over her oatmeal. Rained all night so I dont have to water, going to go see if the wind knocked anything down
+[Wed 2026-05-13 08:16] companion: good, that's her three done. june's still got a grudge on that store tomato, and it sounds like it'll last all season. hope the wind didn't knock anything over. tell me what you find out there.
+[Wed 2026-05-13 10:23] you: Wind took one of the cages clean over, one of them Early Girls. Snapped a branch with 3 green ones on it. Set em on the windowsill. June says it was the crooked cage and shes probably right
+[Wed 2026-05-13 10:23] companion: oof, a snapped branch hurts. those three green ones on the sill should ripen fine. june's right about the cage, so that's another point for the supervisor.
+[Wed 2026-05-13 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Wed 2026-05-13 20:09] you: Blood thinners in her. Fried up some eggs for supper and June asked was the tomato on the side from the store. In May. Course it was, mine are sitting green on the windowsill
+[Wed 2026-05-13 20:09] companion: ha, june's got a sharp eye for store tomatoes. yours on the windowsill will beat that one by a mile.
+[Thu 2026-05-14 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Thu 2026-05-14 08:15] you: June got her three. Sun's out so them green ones moved over to the south window. She says they dont need sun to ripen, they need to be left alone. 50 years married and she still knows more than me
+[Thu 2026-05-14 08:15] companion: ha, june's got the last word on tomatoes again. sounds like she's right, leave them be and let the sun do its thing. 50 years is a good run of being outvoted.
+[Thu 2026-05-14 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Thu 2026-05-14 20:10] you: Blood thinners in. One of them windowsill ones is starting to turn a little yellow. June says she saw it first
+[Thu 2026-05-14 20:10] companion: ha, june's eagle eye strikes again. yellow means it's ripening, so that's the first win on the sill.
+[Fri 2026-05-15 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Fri 2026-05-15 08:15] you: June got her three. That yellow one is more orange this morning. Therapy lady comes at 10 so Im hiding the breakfast dishes
+[Fri 2026-05-15 08:15] companion: ha, the sill tomato is climbing the color chart. hide those dishes, and good luck with the therapy lady at 10.
+[Fri 2026-05-15 11:40] you: Therapy lady just left. June walked to the porch and back with just the cane, no hand from me. First time since the stroke. Had to go look at the tomatoes a while after
+[Fri 2026-05-15 11:40] companion: walt, that's a big one. her first walk on her own since the stroke, and you got to see it. no wonder you had to go look at the tomatoes for a while.
+[Fri 2026-05-15 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Fri 2026-05-15 20:10] you: Blood thinners in. June walked to the kitchen for it with the cane, showing off now. Called our daughter and told her about the porch and June acted like it was nothing. That orange one ought to be ready Sunday, shes getting the first slice
+[Fri 2026-05-15 20:10] companion: ha, june's showing off with the cane now, and she's right to. the kitchen counts. glad you got to call your daughter. sunday's first slice sounds like it'll be worth the wait.
+[Sat 2026-05-16 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Sat 2026-05-16 08:15] you: June got her three. She walked to the table on the cane and then told me my eggs were runny. Orange one's near about red on one side, I turned it so she cant see and claim she saw it first
+[Sat 2026-05-16 08:15] companion: ha, june clocked the runny eggs from the table on her cane, she's a full inspector now. turning the tomato was smart, but she'll know it's almost red.
+[Sat 2026-05-16 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Sat 2026-05-16 20:09] you: Blood thinners in. June spotted the red side around 2 oclock, I dont know how, I think she got up and looked. Says she saw it first. I aint even mad, that means she walked clear over to the south window with nobody asking her to
+[Sat 2026-05-16 20:09] companion: ha, june's got radar for tomatoes and a cane now. walking over to that window on her own is another good one, walt.
+[Sun 2026-05-17 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Sun 2026-05-17 08:16] you: June got her three. Todays the day for that tomato. Im going to slice it at dinner with a little salt and she gets the first piece like I said. She'll probably tell me it could of used another day
+[Sun 2026-05-17 08:16] companion: ha, she'll probably be right, but it's had its days. enjoy that first slice with june, walt. fifty years and she still gets first piece.
+[Sun 2026-05-17 13:04] you: Well we ate it. Gave June the first slice like I said, she chewed on it a long time just to make me wait. Said it was real good. Didnt even say it needed another day. I about fell out of my chair
+[Sun 2026-05-17 13:04] companion: ha, she made you wait on purpose, didn't she. 'real good' from june is about as high as it gets, walt. glad you got to see her face when she said it.
+[Sun 2026-05-17 20:00] companion: Walt, time for June's 8pm blood thinner. The atorvastatin is in the mornings now.
+[Sun 2026-05-17 20:10] you: Blood thinners in her. June saved the seeds off that slice on a paper towel, says were planting her tomato next year. Hers now, you notice
+[Sun 2026-05-17 20:10] companion: ha, so she's claiming the whole plant now. that's a good deal for walt, honestly. seeds on a paper towel is about as June as it gets.
+[Mon 2026-05-18 08:00] companion: Walt, time for June's 8am pills: lisinopril, blood thinner, and atorvastatin.
+[Mon 2026-05-18 16:00] you: June got her three this morning. Slept in some so it was closer to 9 when I thought of it but they're in her. Them seeds are dry on the paper towel and she had me write JUNE on an envelope for em, in big letters so I dont get ideas
+[Mon 2026-05-18 16:00] companion: ha, an envelope with JUNE in big letters is the cleanest claim i've ever seen. glad her pills got in, even a bit late.

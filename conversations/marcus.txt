@@ -1,0 +1,10 @@
+/new America/Chicago 2026-05-04 12:10
+[Mon 2026-05-04 12:10] you: hey, buddy of mine said to try this. I fly to Seattle tomorrow and I always forget stuff. can you remind me tonight at 8 to pack my laptop charger and print the quote for the Bellevue client?
+[Mon 2026-05-04 12:10] companion: on it, 8pm tonight. have a good flight tomorrow!
+[Mon 2026-05-04 15:45] you: oh also add my badge/business cards to that 8pm one. totally would've left those
+[Mon 2026-05-04 15:45] companion: good catch, adding badge and business cards to the 8pm one.
+[Mon 2026-05-04 20:00] companion: hey, time to pack for Seattle: laptop charger, print the Bellevue client quote, and your badge and business cards!
+[Mon 2026-05-04 20:05] you: ok packing now. whats the weather looking like in seattle this week, do i need a real jacket
+[Mon 2026-05-04 20:05] companion: i can't pull the live forecast, but early may in seattle is usually mid-60s and drizzly. bring a light rain jacket or a warm layer, not a heavy coat. check a forecast app for the exact days.
+[Mon 2026-05-04 20:40] you: cool, throwing in a rain jacket. can you remind me tmrw at 4pm seattle time to confirm wednesday's meeting w the bellevue guy
+[Mon 2026-05-04 20:40] companion: done, tomorrow at 4pm seattle time (6pm chicago) to confirm wednesday's meeting. rain jacket is a smart call.
