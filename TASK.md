@@ -24,11 +24,10 @@ Fork this repository and work in your fork. When you finish, send us the link to
    - what you decided to change, and what you noticed but left alone, and why;
    - how you know that the new version is better, and how sure you are;
    - what you tried that did not work.
-3. Your AI working history: exported coding-agent sessions or the main prompts. The fork is public, so remove anything private. If you prefer, send the history to us separately.
 
 ## After that
 
-We will run your version, the original and one more version on conversations that you have not seen, and compare the replies without knowing which is which. We will also read your page and your AI working history. Then we will decide on the next steps.
+We will run your version, the original and one more version on conversations that you have not seen, and compare the replies without knowing which is which. We will also read your page. Then we will decide on the next steps.
 
 You should be able to explain any part of your changes, including the parts that AI wrote. We do not grade a user interface, deployment, or the amount of code.
 
