@@ -90,6 +90,7 @@ class Chat:
         self.state = store.empty_state(tz, start)
         self.save()
         self.info(f"new person in {tz}, clock at {stamp(start, tz)}")
+        self.info("the clock is simulated and moves only with /skip or /goto, e.g. /skip 1h")
 
     def cmd_goto(self, arg: str) -> None:
         now = self._now()
